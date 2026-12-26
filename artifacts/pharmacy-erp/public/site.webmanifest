@@ -1,6 +1,6 @@
 {
-  "name": "Pharmacy OS — Smart Pharmacy Management",
-  "short_name": "Pharmacy OS",
+  "name": "PharmaCare OS — Smart Pharmacy Management",
+  "short_name": "PharmaCare OS",
   "description": "A secure, responsive pharmacy operations platform for inventory, sales, orders, customers, payments and reports.",
   "start_url": "/",
   "display": "standalone",
