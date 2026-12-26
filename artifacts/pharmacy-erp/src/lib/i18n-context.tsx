@@ -37,7 +37,7 @@ const arabic: Record<string, string> = {
   "Unlock all Features": "فتح جميع المزايا",
   "Verify Identity": "تحقق من الهوية",
   "Loading workspace...": "جارٍ تحميل مساحة العمل...",
-  "Welcome Code Astro!": "مرحبًا بك في صيدليتك!",
+  "Welcome to PharmaCare!": "مرحبًا بك في PharmaCare!",
   "Pharmacy Sales Results": "نتائج مبيعات الصيدلية",
   "Todays Sales": "مبيعات اليوم",
   "Available Categories": "التصنيفات المتاحة",
