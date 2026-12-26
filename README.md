@@ -1,4 +1,4 @@
-# Pharmacy ERP
+# PharmaCare
 
 A full-stack pharmacy operations system: a React dashboard, an Express API and durable SQLite storage. It runs on a local machine or in Docker, and there is a hosted demo.
 
@@ -6,7 +6,7 @@ A full-stack pharmacy operations system: a React dashboard, an Express API and d
 
 ## Project Overview
 
-Pharmacy ERP covers the daily work of a small pharmacy in one app: selling at the counter, tracking stock and expiry, buying from suppliers, keeping customer records, and reporting. The interface is available in English and Arabic and is responsive on desktop, tablet and mobile.
+PharmaCare covers the daily work of a small pharmacy in one app: selling at the counter, tracking stock and expiry, buying from suppliers, keeping customer records, and reporting. The interface is available in English and Arabic and is responsive on desktop, tablet and mobile.
 
 Status: working application with an automated backend test suite. It is a portfolio project. It has not been used in a real pharmacy, and it does not connect to Egypt's EPTTS service (see [External integrations](#external-integrations)).
 
