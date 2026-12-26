@@ -73,7 +73,7 @@ export function PharmacyShell({ children }: { children: ReactNode }) {
   const activePath = location.split("?")[0].replace(/\/$/, "") || "/";
 
   useEffect(() => {
-    const pharmacyName = settingsQuery.data?.pharmacyName ?? "Pharmacy";
+    const pharmacyName = settingsQuery.data?.pharmacyName ?? "PharmaCare";
     document.title =
       language === "AR"
         ? `${pharmacyName} | إدارة ذكية`
@@ -151,7 +151,7 @@ export function PharmacyShell({ children }: { children: ReactNode }) {
               <span className="text-xl font-medium leading-none">+</span>
             </div>
             <p className="text-[21px] font-semibold tracking-[-.04em] text-foreground">
-              {settingsQuery.data?.pharmacyName ?? "Pharmacy"}
+              {settingsQuery.data?.pharmacyName ?? "PharmaCare"}
             </p>
             <button
               aria-label="Close navigation"
