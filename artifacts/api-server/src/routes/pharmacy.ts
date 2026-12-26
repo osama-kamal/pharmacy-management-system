@@ -468,8 +468,8 @@ const payments: Payment[] = [
   },
 ];
 let settings: Settings = {
-  pharmacyName: "Pharmacy",
-  email: "budiono.siregar@gmail.com",
+  pharmacyName: "PharmaCare",
+  email: "osamahamroush9@gmail.com",
   phone: "+20 100 000 0000",
   address: "New Cairo, Egypt",
   currency: "EGP",

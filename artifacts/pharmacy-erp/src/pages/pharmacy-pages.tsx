@@ -754,7 +754,7 @@ export function DashboardPage() {
   return (
     <div>
       <PageHeading
-        title="Welcome Code Astro!"
+        title="Welcome to PharmaCare!"
         action={
           <Button variant="secondary" onClick={() => setLocation("/profile")}>
             Team Member <ChevronDownIcon />
@@ -911,7 +911,7 @@ function DashboardPageLegacy() {
     <div>
       <PageHeading
         eyebrow="Tuesday, September 8, 2026"
-        title="Good morning, Budiono."
+        title="Good morning, Osama."
         description="Here’s the pulse of your pharmacy today."
         action={
           <Button
@@ -3130,8 +3130,8 @@ export function SettingsPage() {
     message: "",
   });
   const [form, setForm] = useState({
-    pharmacyName: "Pharmacy",
-    email: "budiono.siregar@gmail.com",
+    pharmacyName: "PharmaCare",
+    email: "osamahamroush9@gmail.com",
     phone: "+20 100 000 0000",
     address: "New Cairo, Egypt",
     currency: "EGP",
