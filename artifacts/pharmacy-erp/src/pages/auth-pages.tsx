@@ -66,7 +66,7 @@ export function LoginPage() {
               <span className="grid size-10 place-items-center rounded-full bg-[#7be3d7] text-2xl text-[#003f42]">
                 +
               </span>
-              <span className="text-2xl font-semibold">Pharmacy</span>
+              <span className="text-2xl font-semibold">PharmaCare</span>
             </div>
             <h1 className="mt-10 max-w-md text-3xl font-medium leading-[1.08] tracking-[-.055em] sm:mt-14 sm:text-4xl lg:mt-24 lg:text-5xl">
               Everything your pharmacy needs, in one calm workspace.
@@ -87,7 +87,7 @@ export function LoginPage() {
               Welcome back
             </p>
             <h2 className="mt-2 text-3xl font-medium tracking-[-.045em]">
-              Sign in to Pharmacy
+              Sign in to PharmaCare
             </h2>
             <p className="mt-2 text-xs text-muted-foreground">
               Enter your workspace credentials to continue.
