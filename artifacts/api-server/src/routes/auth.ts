@@ -42,7 +42,7 @@ const maxSessions = 50;
 const adminEmail = process.env["ADMIN_EMAIL"] ?? "admin@pharmacy.local";
 const adminPassword = process.env["ADMIN_PASSWORD"] ?? "pharmacy123";
 const defaultProfile: UserProfile = {
-  name: "Budiono Siregar",
+  name: "Osama Kamal",
   email: adminEmail,
   phone: "",
   address: "",
